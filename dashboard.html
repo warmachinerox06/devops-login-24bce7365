@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2 id="welcome">Welcome</h2>
+    <p>You are logged in to the DevOps Lab portal.</p>
+    <p><a href="profile.html">Profile</a><a href="about.html">About</a><a href="#" onclick="logout()">Logout</a></p>
+  </div>
+  <script>
+    const name = sessionStorage.getItem("name");
+    if (!name) { window.location.href = "index.html"; }
+    document.getElementById("welcome").textContent = "Welcome, " + name;
+    function logout() { sessionStorage.clear(); window.location.href = "index.html"; }
+  </script>
+</body>
+</html>
