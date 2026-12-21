@@ -1,0 +1,7 @@
+{
+  "users": [
+    { "username": "student1", "password": "devops123", "name": "Student One" },
+    { "username": "admin", "password": "admin@123", "name": "Lab Admin" },
+    { "username": "lalit", "password": "lalit123", "name": "CH Lalit Abhinav" }
+  ]
+}
